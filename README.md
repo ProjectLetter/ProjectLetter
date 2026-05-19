@@ -1,16 +1,37 @@
-## Hi there 👋
+# project letter 📖
 
-<!--
-**ProjectLetter/ProjectLetter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> One letter. One idea. One project.
 
-Here are some ideas to get you started:
+A collection of open-source projects, each named after a letter of the alphabet. Different ideas, different tools, different fields — built to learn, and shared to help.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📦 Projects
+
+| Letter | Status | Description |
+|--------|--------|-------------|
+| `A` | coming soon | — |
+| `B` | coming soon | — |
+| `...` | — | — |
+| `Z` | coming soon | — |
+
+> Each repo lives at `project-letter/project-[letter]`
+
+---
+
+## 🎯 Goals
+
+- Build things that are actually useful, not just demos
+- Cover a wide range of topics — web, tools, games, scripts, whatever fits
+- Keep everything open and well-documented
+- Learn in public and help others do the same
+
+---
+
+## 🤝 Contributing
+
+Found a bug or have an idea? Open an issue in the relevant repo — always welcome.
+
+---
+
+*Built with curiosity. Shared for free. 🚀*
